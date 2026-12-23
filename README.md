@@ -82,4 +82,4 @@ If one of them made something click, a star helps the next person find it.
 
 ---
 
-Made by [BOX² Studio](https://github.com/Babouche06610). New to Python? [python-by-example](https://github.com/Babouche06610/python-by-example) · [Discord](https://discord.gg/krqDb83zG6) · [Support us](https://buymeacoffee.com/box2studio) · MIT license
+Made by [BOX² Studio](https://github.com/Babouche06610). Stuck on an error? [errors-explained](https://github.com/Babouche06610/errors-explained) · [Discord](https://discord.gg/krqDb83zG6) · [Support us](https://buymeacoffee.com/box2studio) · MIT license
